@@ -2,7 +2,7 @@
 
 int main() {
 
-int choice, win = 0, coins = 0, lifejacket = 0, attack = 0, torch = 0, symbols[3] = {3, 1, 2}, playerSymbols[3], correct = 0;
+int choice, win = 0, coins = 0, lifejacket = 0, attack = 0, torch = 0, symbols[3] = {3, 1, 2}, playerSymbols[3], correct = 0, i;
 
 	printf("====================================================\n");                        
     printf("                                                    \n");
